@@ -5,26 +5,19 @@
     "distancia_km": 17.1
   },
   "actual": {
-    "fecha_hora": "2026-12-08T07:00:00+0000",
-    "temperatura": -0.9,
-    "humedad": 85.0,
+    "fecha_hora": "2026-12-08T21:00:00+0000",
+    "temperatura": 4.5,
+    "humedad": 70.0,
     "precipitacion": 0.0,
-    "viento_medio": 2.3,
-    "viento_racha": 3.4
+    "viento_medio": 1.7,
+    "viento_racha": 2.9
   },
   "tendencia": [
     {
-      "fecha": "2026-12-07",
-      "temp_media": 3.0,
-      "temp_min": 1.2,
-      "temp_max": 6.1,
-      "precipitacion_total": 0.0
-    },
-    {
       "fecha": "2026-12-08",
-      "temp_media": 0.2,
-      "temp_min": -0.9,
-      "temp_max": 1.6,
+      "temp_media": 8.9,
+      "temp_min": -0.1,
+      "temp_max": 13.9,
       "precipitacion_total": 0.0
     }
   ]
